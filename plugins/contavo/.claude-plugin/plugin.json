@@ -1,0 +1,11 @@
+{
+  "name": "contavo",
+  "displayName": "Contavo",
+  "version": "1.0.0",
+  "description": "As finanças da casa no Claude: resumo do mês, contas a vencer, onde você gastou mais, faturas dos cartões, orçamentos e lançamento de despesas, pelo conector oficial do Contavo.",
+  "author": { "name": "Contavo", "url": "https://contavo.org" },
+  "homepage": "https://contavo.org/docs/mcp",
+  "repository": "https://github.com/contavo/claude",
+  "license": "MIT",
+  "keywords": ["financas", "financas-pessoais", "orcamento", "contavo", "mcp"]
+}

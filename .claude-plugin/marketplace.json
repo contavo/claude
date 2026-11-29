@@ -1,0 +1,17 @@
+{
+  "name": "contavo",
+  "description": "Plugins oficiais do Contavo, as finanças da casa, para o Claude.",
+  "owner": {
+    "name": "Contavo",
+    "url": "https://contavo.org"
+  },
+  "plugins": [
+    {
+      "name": "contavo",
+      "source": "./plugins/contavo",
+      "description": "Consulte e lance as finanças do seu Espaço no Contavo pelo Claude: resumo do mês, contas a vencer, gastos por categoria, faturas, orçamentos e lançamento de despesas.",
+      "category": "productivity",
+      "tags": ["financas", "contavo", "orcamento", "mcp"]
+    }
+  ]
+}

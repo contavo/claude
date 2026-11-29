@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "contavo": {
+      "type": "http",
+      "url": "https://api.contavo.org/mcp"
+    }
+  }
+}
