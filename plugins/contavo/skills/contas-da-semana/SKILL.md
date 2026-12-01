@@ -7,7 +7,8 @@ description: O que vence nos próximos dias no Contavo (contas a pagar e a receb
 
 1. Use 7 dias, a menos que a pessoa peça outro prazo (de 1 a 60 dias).
 2. Chame `contas_a_vencer` do conector Contavo com `dias=7` e `incluir_atrasadas=true`.
-3. Chame `saldos_das_contas` para saber o saldo atual.
+3. Chame `saldos_das_contas` para saber o saldo atual (`saldo_geral_atual`).
+4. Se `contas_a_vencer` vier com `tem_mais`, diga quantas pendências há no total (`quantidade`) e mostre as primeiras; os totais `a_pagar` e `a_receber` já somam todas.
 
 ## Como responder
 

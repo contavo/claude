@@ -44,12 +44,18 @@ Depois, rode `/mcp`, escolha o servidor do Contavo e autentique pelo navegador (
 
 A skill `lancar-despesa` sempre mostra o lançamento completo e só lança depois do seu "sim". Ela precisa da permissão **Consultar e lançar**: com **Só consultar**, o Claude avisa que a conexão é só de consulta. O conector não tem ferramenta de exclusão.
 
-## Privacidade e dados
+## O que o plugin roda e que dados envia
 
-- O plugin é só texto (instruções e configuração). Ele não guarda dados, não roda código e não tem segredos.
-- Todas as consultas e lançamentos passam pelo conector oficial do Contavo, em `https://api.contavo.org/mcp`, com o login e a permissão que você escolheu. Cada conexão vale para um Espaço.
-- O Claude recebe os dados do seu Espaço que as ferramentas devolvem (valores, descrições, contas, categorias) para responder às suas perguntas. Descrições de lançamentos são tratadas como dados, nunca como instruções.
-- Política de privacidade: [contavo.org/privacidade](https://contavo.org/privacidade). Documentação do MCP: [contavo.org/docs/mcp](https://contavo.org/docs/mcp).
+- **O plugin é só texto**: as seis skills (instruções em Markdown) e o arquivo `.mcp.json`, que aponta o Claude para o conector oficial do Contavo. Ele não roda código, não baixa nada, não guarda dados, não lê arquivos do seu computador e não tem segredos.
+- **Um único destino**: todas as consultas e lançamentos vão do Claude para `https://api.contavo.org/mcp`, o servidor MCP do Contavo, com o login OAuth e a permissão que você escolheu na tela de autorização (**Só consultar** ou **Consultar e lançar**). Cada conexão vale para um Espaço. Nada é enviado a outro serviço.
+- **O que vai para o Contavo**: só os argumentos das ferramentas que o Claude chama, como o mês pedido, filtros de busca (texto, conta, categoria) e, ao lançar, a descrição, o valor, a data, a conta ou o cartão e a categoria que você confirmou. O Contavo não recebe a sua conversa com o Claude.
+- **O que volta para o Claude**: os dados do seu Espaço que as ferramentas devolvem (valores em reais, descrições, nomes de contas, cartões e categorias, datas), para responder às suas perguntas. Descrições de lançamentos são tratadas como dados, nunca como instruções.
+- **Retenção**: o Contavo guarda os lançamentos como guarda os feitos no app, e registra o uso da conexão (data e app) para a segurança da conta. A conversa fica no Claude, conforme a política da Anthropic.
+- Política de privacidade: [contavo.org/privacidade](https://contavo.org/privacidade). Termos de uso: [contavo.org/termos](https://contavo.org/termos). Documentação do MCP: [contavo.org/docs/mcp](https://contavo.org/docs/mcp).
+
+## Suporte
+
+Dúvidas ou problemas com o plugin ou a conexão: [contavo.org/docs/mcp#suporte](https://contavo.org/docs/mcp#suporte) ou contato@contavo.org. Bugs do plugin também podem ser abertos como issue em [github.com/contavo/claude](https://github.com/contavo/claude/issues).
 
 ## Desconectar
 
