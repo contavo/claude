@@ -5,10 +5,9 @@ description: Ranking das categorias de despesa de um mês no Contavo, comparado 
 
 # Onde gastei mais
 
-1. Descubra o mês. Sem mês na pergunta, use o atual. Converta para `AAAA-MM` e calcule o mês anterior.
-2. Chame `gastos_por_categoria` do conector Contavo com `mes=<mês pedido>` (tipo despesa é o padrão).
-3. Chame de novo com `mes=<mês anterior>`.
-4. Se a pessoa perguntar por uma categoria só ("quanto gastei com mercado"), use o mesmo resultado; para ver as compras, chame `buscar_lancamentos` com `categorias=["Mercado"]` e o mês.
+1. Descubra o mês. Sem mês na pergunta, use o atual. Converta para `AAAA-MM`.
+2. Chame `gastos_por_categoria` do conector Contavo com `mes=<mês pedido>` (tipo despesa é o padrão). O resultado já traz, em cada categoria e no total, o `percentual` e o `periodo_anterior` (o mês anterior): não precisa chamar de novo.
+3. Se a pessoa perguntar por uma categoria só ("quanto gastei com mercado"), use o mesmo resultado; para ver as compras, chame `buscar_lancamentos` com `categorias=["Mercado"]` e o mês. Ele devolve 20 por vez; com `tem_mais`, peça a próxima página com `deslocamento=<proximo_deslocamento>` só se a pessoa quiser ver tudo (os totais já vêm em `despesas`).
 
 Por padrão conta só o realizado (o que já foi pago), como nos Relatórios do Contavo. Se a pessoa quiser incluir o que ainda vai pagar, use `incluir_pendentes=true` e diga isso na resposta.
 

@@ -8,7 +8,7 @@ description: Faturas dos cartões de crédito no Contavo, com situação, fecham
 1. Sem cartão na pergunta, chame `faturas_do_cartao` do conector Contavo sem `cartao` (traz todos os cartões ativos).
 2. Com um cartão citado, passe `cartao=<nome>`. Se a ferramenta disser que o nome é ambíguo, mostre as opções e pergunte qual.
 3. Para uma fatura de um mês específico, passe `mes=AAAA-MM` (o mês do nome da fatura).
-4. Se a pessoa quiser ver as compras, use `incluir_compras=true`.
+4. Se a pessoa quiser ver as compras, use `incluir_compras=true` (até 50 por fatura; `compras_omitidas` diz quantas ficaram de fora, e `buscar_lancamentos` com `cartoes=[<nome>]` traz o resto).
 
 ## Como responder
 

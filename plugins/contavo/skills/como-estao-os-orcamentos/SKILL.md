@@ -6,7 +6,7 @@ description: Situação dos orçamentos (limites de gastos e metas de receita) d
 # Como estão os orçamentos
 
 1. Descubra o mês. Sem mês na pergunta, use o atual, em `AAAA-MM`.
-2. Chame `orcamentos` do conector Contavo com `mes=AAAA-MM`.
+2. Chame `orcamentos` do conector Contavo com `mes=AAAA-MM`. Cada linha já traz `definido`, `realizado`, `falta`, o `percentual` usado e `passou_do_limite` quando estourou.
 
 ## Como responder
 
